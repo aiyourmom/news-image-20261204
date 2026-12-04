@@ -197,7 +197,7 @@ STORIES = [
     ("WORLD", "Jurong Island silo fire: seven treated",
      "Seven treated after a fire on Jurong Island."),
     ("WORLD", "Duterte testifies at impeachment trial",
-     "Ex-president testifies in the Philippines."),
+     "Vice-President testifies in impeachment trial."),
     ("CULTURE", "Hanukkah begins as Kyiv mourns",
      "First candle lit on Hanukkah's first night."),
     ("CULTURE", "'Project Hail Mary' tops critics' list",
@@ -236,7 +236,7 @@ def main():
     d.text((mx, 442), "FOR A THIRD DAY", font=f_head, fill=INK)
     f_deck = font(SERIF, 19)
     deck = ("A mall in Obolon is hit, four killed; the National Opera is damaged and "
-            "its bass, Oleksandr Melnyk, is dead. Fourteen killed in three days of strikes.")
+            "its bass, Oleksandr Melnyk, is dead. Fourteen killed in two days of strikes.")
     dl = wrap(d, deck, f_deck, W - 2 * mx)
     y = 500
     for line in dl[:2]:
